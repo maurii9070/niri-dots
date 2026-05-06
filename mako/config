@@ -1,0 +1,31 @@
+# Mako notification daemon configuration
+# Docs: man 5 mako
+
+max-history=50
+sort=-time
+layer=overlay
+anchor=top-right
+font=FiraCode Nerd Font 11
+background-color=#121212
+text-color=#f2f2f2
+border-color=#7fc8ff
+border-size=2
+border-radius=8
+padding=12
+margin=10
+width=350
+height=200
+icon-path=/usr/share/icons/hicolor
+max-icon-size=48
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+border-color=#a0a0a0
+
+[urgency=normal]
+border-color=#7fc8ff
+
+[urgency=critical]
+border-color=#ff6b6b
+default-timeout=0
